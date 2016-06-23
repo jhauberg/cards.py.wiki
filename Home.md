@@ -1,0 +1,1 @@
+Welcome to the <img width="18" src="https://rawgit.com/jhauberg/cards.py/master/cards/templates/resources/cards.svg" alt="cards.py"> cards.py wiki!
