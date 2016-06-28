@@ -6,6 +6,7 @@
 **Installation**:
  * [[Installing]]
  * [[Uninstalling]]
+ * [[Running it]]
 
 **Generating cards**:
  * [[Datasources]]
