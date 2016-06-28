@@ -1,1 +1,1 @@
-Need additional help, or just have a question? Don't hesitate to contact me at jacob.hauberg@gmail.com!
+Need additional help, or just have a question? Don't hesitate to contact me at jacob.hauberg@gmail.com
