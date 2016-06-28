@@ -9,3 +9,4 @@
 
 **Generating cards**:
  * [[Datasources]]
+ * [[Templates]]
