@@ -1,7 +1,6 @@
- * [[Home]]
+[[Home]]
+[[Showcase]]
 
 **Installation**:
  * [[Installing]]
  * [[Uninstalling]]
-
-[[Showcase]]
