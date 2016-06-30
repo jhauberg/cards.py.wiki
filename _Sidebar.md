@@ -11,3 +11,6 @@
 **Generating cards**:
  * [[Datasources]]
  * [[Templates]]
+
+**Developing**:
+ * [[Getting Started]]
