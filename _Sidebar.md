@@ -4,8 +4,7 @@
 ===============
 
 **Installation**:
- * [[Installing]]
- * [[Uninstalling]]
+ * [[Installing and uninstalling]]
  * [[Running it]]
 
 **Generating cards**:
